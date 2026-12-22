@@ -1,0 +1,137 @@
+@font-face {
+  font-family: DM;
+  src: url(/assets/dm-sans.woff2) format('woff2');
+  font-weight: 100 1000;
+  font-display: swap;
+}
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+html {
+  font:
+    16px/1.5 DM,
+    Arial,
+    sans-serif;
+  scroll-behavior: smooth;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button,
+select {
+  cursor: pointer;
+}
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+:focus-visible {
+  outline: 3px solid #2750ff;
+  outline-offset: 4px;
+}
+a:hover {
+  text-decoration: underline;
+}
+.demo-bar {
+  background: #161821;
+  color: #fff;
+  padding: 9px 5%;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.demo-bar span {
+  color: #dddfea;
+}
+svg {
+  width: 1.2em;
+  height: 1.2em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+dialog {
+  color: inherit;
+  background: white;
+  border: none;
+  border-radius: 16px;
+  width: min(92%, 480px);
+  padding: 26px;
+  max-height: 90dvh;
+}
+dialog::backdrop {
+  background: #11151f77;
+  backdrop-filter: blur(3px);
+}
+dialog[open] {
+  box-shadow: 0 20px 60px #14132030;
+}
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+.dialog-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.dialog-heading h2 {
+  font-size: 24px;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+.close {
+  width: 38px;
+  height: 38px;
+  font-size: 23px;
+  line-height: 1;
+  border-radius: 50%;
+  background: #f1f2f4;
+  flex: none;
+}
+.close:hover {
+  background: #dadde3;
+}
+@media (max-width: 480px) {
+  .demo-bar {
+    font-size: 12px;
+  }
+  .demo-bar span {
+    text-align: right;
+  }
+  dialog {
+    padding: 20px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}

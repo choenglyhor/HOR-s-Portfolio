@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Paywise | LYHOR CHOENG’s HR and Payroll Demo</title>
+  <meta name="description" content="Review monthly pay, adjust bonuses and deductions and export a report using fictional employee records.">
+  <link rel="icon" href="/assets/lc.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../demo.css">
+  <link rel="stylesheet" href="payroll.css">
+  <script defer src="payroll.js"></script>
+</head>
+<body>
+  <div class="demo-bar"><a href="/#projects">← Back to portfolio</a><span>Payroll demo · Fictional data</span></div>
+  <header><div class="wrap">
+    <div class="logo"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M3 14 18 4l15 10-15 10Z M3 22l15 10 15-10"/></svg>Paywise</div>
+    <div class="account"><span>HR workspace</span><b>HR</b></div>
+  </div></header>
+  <main class="wrap">
+    <noscript>Enable JavaScript to try this interactive dashboard.</noscript>
+    <section aria-labelledby="title">
+      <div class="toolbar">
+        <h1 id="title">Payroll overview</h1>
+        <div>
+          <select aria-label="Pay period" id="month"></select>
+          <button class="action" id="export"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Export CSV</button>
+        </div>
+      </div>
+      <div class="overview">
+        <article class="chart">
+          <h2>Net payroll</h2>
+          <p id="net"></p>
+          <div class="bars" aria-label="Payroll for the last six periods" role="group"></div>
+        </article>
+        <article class="breakdown">
+          <h2>Pay breakdown</h2>
+          <dl>
+            <div><dt>Base pay</dt><dd id="base"></dd></div>
+            <div><dt>Bonuses</dt><dd id="bonus"></dd></div>
+            <div><dt>Deductions</dt><dd id="deductions"></dd></div>
+            <div><dt>Total net pay</dt><dd id="sum"></dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+    <section class="directory" aria-labelledby="staff-title">
+      <div class="toolbar">
+        <h2 id="staff-title">Employees <span id="counter"></span></h2>
+        <input type="search" aria-label="Search employees or departments" placeholder="Search name or department" maxlength="80">
+      </div>
+      <div class="table-area">
+        <table>
+          <thead><tr><th scope="col">Employee</th><th scope="col">Department</th><th scope="col">Base pay</th><th scope="col">Bonus</th><th scope="col">Deductions</th><th scope="col">Net pay</th><th scope="col">Action</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <p id="empty" hidden>No employees found. Try another name or department.</p>
+      </div>
+    </section>
+    <p class="note">All amounts are in USD. Changes stay in this tab and reset when you reload. The CSV includes everyone in the selected month.</p>
+    <p class="sr" role="status"></p>
+  </main>
+  <dialog aria-labelledby="edit-title">
+    <form>
+      <div class="dialog-heading"><h2 id="edit-title">Edit pay</h2><button type="button" aria-label="Close editor" class="close">×</button></div>
+      <p id="employee"></p>
+      <p id="base-display"></p>
+      <label>Bonus ($)<input name="bonus" type="number" min="0" max="100000" step="0.01" required></label>
+      <label>Deductions ($)<input name="deduction" type="number" min="0" step="0.01" required></label>
+      <p id="preview" aria-live="polite"></p>
+      <button class="action">Save changes</button>
+    </form>
+  </dialog>
+</body>
+</html>

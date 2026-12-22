@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Forma Furniture | LYHOR CHOENG’s E-Commerce Website Demo</title>
+  <meta name="description" content="Explore a demo furniture store, filter products and try adding items to a bag. No purchases or payments.">
+  <link rel="icon" href="/assets/lc.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../demo.css">
+  <link rel="stylesheet" href="store.css">
+  <script defer src="store.js"></script>
+</head>
+<body>
+  <div class="demo-bar"><a href="/#projects">← Back to portfolio</a><span>Store demo · No real orders</span></div>
+  <header>
+    <span class="logo">forma<span>.</span></span>
+    <nav aria-label="Collections"><a href="#collection" data-category="All">Shop all</a><a href="#collection" data-category="Seating">Seating</a><a href="#collection" data-category="Lighting">Lighting</a></nav>
+    <button id="open-bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16l1 14H3zM8 9V6a4 4 0 1 1 8 0v3"/></svg> Bag (<span id="count">0</span>)</button>
+  </header>
+  <main>
+    <div class="feature">
+      <div>
+        <p class="eyebrow">The living collection</p>
+        <h1>Room to<br><em>slow down.</em></h1>
+        <p>Soft textures and simple shapes for a quieter home.</p>
+        <a class="buy" href="#collection" data-category="All">Shop collection <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19h14V5"/></svg></a>
+      </div>
+      <img src="lounge.webp" width="950" height="720" alt="Bright yellow armchair under a brass lamp in a sunlit living room">
+    </div>
+    <section id="collection" aria-labelledby="catalog-title">
+      <div class="section-header">
+        <h2 id="catalog-title">The collection</h2>
+        <div role="group" aria-label="Filter by category">
+          <button data-category="All" aria-pressed="true">All</button>
+          <button data-category="Seating" aria-pressed="false">Seating</button>
+          <button data-category="Lighting" aria-pressed="false">Lighting</button>
+        </div>
+      </div>
+      <div class="products"></div>
+      <noscript>To browse and try the shopping bag, enable JavaScript.</noscript>
+    </section>
+  </main>
+  <dialog aria-labelledby="bag-title" id="bag">
+    <div class="dialog-heading"><h2 id="bag-title">Your bag</h2><button class="close" aria-label="Close bag">×</button></div>
+    <div id="contents"></div>
+    <p class="total" aria-live="polite"></p>
+    <div class="bag-action">
+      <p>No payment or personal information needed.</p>
+      <button class="buy" id="checkout">Complete demo checkout</button>
+    </div>
+    <button class="continue">Continue shopping</button>
+  </dialog>
+</body>
+</html>

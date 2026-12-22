@@ -1,0 +1,27 @@
+.controls {
+  display: none;
+}
+@media (max-width: 900px) {
+  .menu {
+    display: none;
+  }
+  .mast {
+    height: auto;
+    flex-wrap: wrap;
+    padding-top: 12px;
+  }
+  nav {
+    display: flex;
+    position: static;
+    overflow-x: auto;
+    order: 3;
+    box-shadow: none;
+    width: 100%;
+    gap: 18px;
+    padding: 0;
+    border: 0;
+  }
+  .header {
+    position: relative;
+  }
+}

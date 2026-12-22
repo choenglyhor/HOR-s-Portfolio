@@ -1,0 +1,419 @@
+:root {
+  --blue: #384ce4;
+  --rule: #e4e7f0;
+  --body: #50596c;
+}
+body {
+  background: #f5f7fc;
+  color: #141b30;
+}
+.wrap {
+  width: min(90%, 1150px);
+  margin: auto;
+}
+header {
+  background: #fff;
+  border-bottom: 1px solid var(--rule);
+}
+header div,
+.toolbar,
+.toolbar > div,
+.overview,
+.action,
+dl div,
+th > div,
+.bars,
+.bars div {
+  display: flex;
+  align-items: center;
+}
+header .wrap,
+.toolbar,
+dl div,
+.bars {
+  justify-content: space-between;
+}
+header .wrap {
+  height: 78px;
+}
+.logo {
+  font-size: 26px;
+  font-weight: 770;
+  letter-spacing: -0.06em;
+  gap: 8px;
+}
+.logo svg {
+  background: var(--blue);
+  width: 35px;
+  height: 35px;
+  border-radius: 10px;
+  padding: 4px;
+  color: white;
+  stroke-width: 3.5;
+}
+.account {
+  gap: 15px;
+  font-size: 14px;
+  color: var(--body);
+  font-weight: 550;
+}
+.account b,
+.avatar {
+  width: 36px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e7ecff;
+  color: #213baa;
+  font-size: 13px;
+  font-weight: 650;
+}
+.toolbar {
+  margin: 34px 0 24px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.toolbar > div {
+  gap: 12px;
+}
+h1 {
+  font-size: 34px;
+  letter-spacing: -0.05em;
+}
+input,
+select,
+.action {
+  padding: 11px 17px;
+  border: 1px solid #bdc3d2;
+  border-radius: 9px;
+  background: white;
+  min-height: 44px;
+  font-size: 15px;
+  line-height: 1.35;
+}
+input {
+  width: 260px;
+}
+input::placeholder {
+  color: #5a6374;
+}
+select {
+  font-weight: 550;
+  padding-right: 10px;
+}
+.action {
+  color: white;
+  font-weight: 600;
+  gap: 8px;
+  background: var(--blue);
+  border-color: transparent;
+  justify-content: center;
+}
+.action:hover {
+  background: #2434b1;
+}
+.overview {
+  gap: 20px;
+  align-items: stretch;
+}
+article,
+.directory {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid var(--rule);
+  box-shadow: 0 2px 3px #0f2b6504;
+  overflow: hidden;
+}
+article {
+  padding: 24px 26px;
+  flex: 1;
+}
+.chart {
+  flex: 1.65;
+}
+h2 {
+  font-size: 20px;
+  font-weight: 660;
+  letter-spacing: -0.035em;
+}
+#net {
+  font-size: 35px;
+  font-weight: 730;
+  letter-spacing: -0.06em;
+}
+.bars {
+  gap: 6%;
+  align-items: end;
+  padding: 0 1%;
+  margin-top: 16px;
+}
+.bars div {
+  flex: 1;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--body);
+  font-size: 13px;
+  font-weight: 550;
+}
+.bars svg {
+  width: 100%;
+  height: 120px;
+  stroke: none;
+  fill: #c3ceff;
+}
+.bars div:last-child svg {
+  fill: var(--blue);
+}
+dl {
+  margin: 20px 0 0;
+}
+dl div {
+  padding: 13px 0;
+  font-size: 16px;
+}
+dt {
+  color: var(--body);
+}
+dd {
+  margin: 0;
+  font-weight: 650;
+}
+#bonus {
+  color: #037659;
+}
+#deductions {
+  color: #b02f4b;
+}
+dl div:last-child {
+  border-top: 1px solid var(--rule);
+  padding-top: 16px;
+  margin-top: 8px;
+  font-weight: 650;
+}
+.directory {
+  margin-top: 22px;
+}
+.directory .toolbar {
+  margin: 0;
+  padding: 18px 25px;
+}
+#counter {
+  font-size: 14px;
+  letter-spacing: 0;
+  color: var(--blue);
+  background: #eff2ff;
+  padding: 3px 9px;
+  border-radius: 12px;
+  vertical-align: middle;
+  margin-left: 5px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  white-space: nowrap;
+}
+th,
+td {
+  text-align: left;
+  padding: 15px 18px;
+  border-top: 1px solid var(--rule);
+}
+th:first-child {
+  padding-left: 25px;
+}
+th:last-child,
+td:last-child {
+  text-align: right;
+  padding-right: 25px;
+}
+th {
+  font-weight: 600;
+}
+thead th {
+  font-size: 14px;
+  background: #f9faff;
+  color: var(--body);
+  padding-block: 12px;
+}
+th > div {
+  gap: 12px;
+}
+tr:nth-child(3n + 2) .avatar {
+  background: #e0f7ee;
+  color: #005547;
+}
+tr:nth-child(3n + 3) .avatar {
+  background: #fff1db;
+  color: #78390d;
+}
+td button {
+  color: #263dc7;
+  font-weight: 650;
+  font-size: 14px;
+  background: #f0f3ff;
+  padding: 7px 14px;
+  border-radius: 8px;
+}
+td button:hover {
+  background: #dae0ff;
+}
+.note,
+#empty {
+  color: var(--body);
+  font-size: 14px;
+  margin: 24px 0 44px;
+}
+#empty {
+  text-align: center;
+  padding-inline: 15px;
+}
+label {
+  display: block;
+  font-size: 15px;
+  margin-top: 15px;
+}
+form input {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  font-size: 16px;
+}
+#employee,
+#preview {
+  font-weight: 650;
+}
+#base-display {
+  font-size: 15px;
+  color: var(--body);
+}
+#preview {
+  margin: 18px 0;
+}
+form .action {
+  width: 100%;
+}
+.sr {
+  clip-path: inset(50%);
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+@media (max-width: 1020px) {
+  th,
+  td {
+    padding: 13px 9px;
+    font-size: 14px;
+  }
+  article {
+    padding: 18px;
+  }
+  .chart {
+    flex: 1.3;
+  }
+}
+@media (max-width: 880px) {
+  table,
+  tbody {
+    display: block;
+  }
+  thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  tbody tr {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+    border-top: 1px solid var(--rule);
+    padding: 18px 22px;
+  }
+  tbody th:first-child,
+  td,
+  td:last-child {
+    display: flex;
+    padding: 0;
+    border: none;
+    justify-content: space-between;
+  }
+  td[data-label]::before {
+    content: attr(data-label);
+    color: var(--body);
+  }
+  td {
+    grid-column: span 2;
+  }
+  td:last-child {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  tbody th:first-child {
+    grid-column: 1;
+    grid-row: 1;
+  }
+}
+@media (max-width: 720px) {
+  h1 {
+    font-size: 29px;
+  }
+  header .wrap {
+    height: 65px;
+  }
+  .account span {
+    display: none;
+  }
+  .overview {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .toolbar {
+    margin-top: 24px;
+  }
+  .toolbar > div {
+    width: 100%;
+    gap: 8px;
+  }
+  .toolbar > div > * {
+    flex: 1;
+    min-width: 0;
+    font-size: 14px;
+    padding-inline: 7px;
+    white-space: nowrap;
+  }
+  .bars svg {
+    height: 90px;
+  }
+  .bars {
+    gap: 5%;
+  }
+  dl div {
+    padding: 9px 0;
+  }
+  dl {
+    margin: 9px 0 0;
+  }
+  input {
+    width: 100%;
+    font-size: 16px;
+  }
+  .directory .toolbar {
+    padding: 18px;
+  }
+  tbody tr {
+    padding: 15px;
+  }
+  th > div {
+    gap: 8px;
+  }
+  .avatar {
+    width: 30px;
+    font-size: 12px;
+  }
+}
